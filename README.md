@@ -22,6 +22,7 @@ Text to Speech and Speech to Text (JSAPI2) engines for Java
 | Google AI Studio            | [Google Gemini API](https://ai.google.dev/gemini-api/docs/quickstart?lang=python#java_1), Library                                                                                                 |       ✅        |       -        |     🚀      |
 | Qwen3-TTS                   | [Openai API](https://developers.openai.com/api/docs/guides/text-to-speech/), REST                                                                                                                 |       ✅        |       -        |     💡      | voice cloning!   |
 | VoiceStudio                 | [VoiceStudio](https://voicestudio.sh/) (Openai API compatible), REST                                                                                                                              |       ✅        |       -        |     💡      | voice cloning!   |
+| Irodori-TTS                 | [Irodori-TTS](https://github.com/Aratako/Irodori-TTS) (gradio api), REST                                                                                                                          |       ✅        |       -        |     💡      | voice cloning!   |
 
 ## Install
 
@@ -83,6 +84,19 @@ Text to Speech and Speech to Text (JSAPI2) engines for Java
 * default url is `http://127.0.0.1:3900` (the app's backend). this is modifiable by the system property `vavi.speech.voicestudio.url`
 * voice profiles created in the app (cloned voices) are listed as voices
 
+### Irodori-TTS
+
+* install https://github.com/Aratako/Irodori-TTS (v5)
+* run the server before using this library
+  ```shell
+  uv run --no-sync python gradio_app.py --server-name 0.0.0.0 --server-port 7860
+  ```
+* default url is `http://127.0.0.1:7860`. this is modifiable by the system property `vavi.speech.irodoritts.url`
+* voices are
+  * `reference` ... clones the reference audio
+  * `caption` ... a voice described by the voice caption
+  * `none` ... a voice the model picks
+
 ## Usage
 
 ### system property
@@ -107,6 +121,14 @@ Text to Speech and Speech to Text (JSAPI2) engines for Java
  * `vavi.speech.voicestudio.refText` ... when using clone voice, set reference text. (transcription of the audio above)
  * `vavi.speech.voicestudio.language` ... a language for speech (ISO 639-1, e.g. `ja`), default is auto detection.
 
+### system property (irodori-tts specific)
+
+ * `vavi.speech.irodoritts.url` ... the Irodori-TTS gradio server url, default is `http://127.0.0.1:7860`.
+ * `vavi.speech.irodoritts.refAudio` ... reference audio file path for the voice `reference`. (wav, mp3, transcription is not needed)
+ * `vavi.speech.irodoritts.voiceCaption` ... description of the speaker for the voice `caption`. (e.g. `落ち着いた低い声の男性`)
+ * `vavi.speech.irodoritts.styleCaption` ... description of the speaking style, optional.
+ * `vavi.speech.irodoritts.seed` ... seed, default is random.
+
 ### user
 
   * [zundamod](https://github.com/umjammer/zundamod)
@@ -129,7 +151,7 @@ Text to Speech and Speech to Text (JSAPI2) engines for Java
 
  * ~~speech.properties~~
  * engine
-   * https://github.com/Aratako/Irodori-TTS
+   * ~~https://github.com/Aratako/Irodori-TTS~~ (done)
    * [watson](https://www.ibm.com/watson/jp-ja/developercloud/text-to-speech.html)
    * ~~[open jtalk](http://open-jtalk.sourceforge.net/)~~
      * ~~https://github.com/icn-lab/Gyutan~~ (done)

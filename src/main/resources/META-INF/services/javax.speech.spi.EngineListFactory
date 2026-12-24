@@ -9,3 +9,4 @@ vavi.speech.aivis.jsapi2.AivisEngineListFactory
 vavi.speech.googlegenai.jsapi2.GoogleGenAITTSListFactory
 vavi.speech.qwen3tts.jsapi2.Qwen3TtsEngineListFactory
 vavi.speech.voicestudio.jsapi2.VoiceStudioEngineListFactory
+vavi.speech.irodoritts.jsapi2.IrodoriTtsEngineListFactory
