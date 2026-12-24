@@ -23,3 +23,6 @@ voicestudio.language=ja
 voicestudio.clone=true
 voicestudio.refAudio=/Users/foo/var/ref.mp3
 voicestudio.refText=これはサンプルボイスです。
+
+irodoritts.voice=reference
+irodoritts.refAudio=/Users/foo/var/ref.mp3
