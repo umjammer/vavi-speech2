@@ -113,7 +113,7 @@ Text to Speech and Speech to Text (JSAPI2) engines for Java
  * `vavi.speech.qwen3tts.refText` ... when using clone voice, set reference text. (transcription of the audio above)
  * `vavi.speech.qwen3tts.language` ... a language for speech, default is `Auto`.
 
-### system property (voicestudio specific)
+### system property (voice-studio specific)
 
  * `vavi.speech.voicestudio.url` ... the VoiceStudio api server url, default is `http://127.0.0.1:3900`.
  * `vavi.speech.voicestudio.clone` ... clone voice by the reference audio below or not, default is `false`. (when `false`, the selected voice (profile) is used)

@@ -24,7 +24,7 @@
     <jsapi2.groupId>com.github.umjammer.jsapi2</jsapi2.groupId> <!-- org.jvoicexml / com.github.umjammer.jsapi2 -->
     <jsapi2.version>0.6.13</jsapi2.version>
 
-    <jersey.version>3.1.10</jersey.version>
+    <jersey.version>4.0.3</jersey.version>
   </properties>
 
   <profiles>
@@ -40,7 +40,7 @@
           <plugin>
             <groupId>org.codehaus.mojo</groupId>
             <artifactId>properties-maven-plugin</artifactId>
-            <version>1.2.1</version>
+            <version>1.5.0</version>
             <executions>
               <execution>
                 <id>read-properties</id>
@@ -60,7 +60,7 @@
             <!-- don't touch: this works well on github actions -->
             <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-surefire-plugin</artifactId>
-            <version>3.6.0</version>
+            <version>3.7.0</version>
             <configuration>
               <reuseForks>false</reuseForks>
               <trimStackTrace>false</trimStackTrace>
@@ -98,7 +98,7 @@
             <!-- don't touch: this works well on github actions -->
             <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-surefire-plugin</artifactId>
-            <version>3.2.2</version>
+            <version>3.7.0</version>
             <configuration>
               <argLine>
                 -Djava.util.logging.config.file=${project.build.testOutputDirectory}/logging.properties
@@ -126,7 +126,7 @@
           <plugin>
             <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-antrun-plugin</artifactId>
-            <version>3.1.0</version>
+            <version>3.2.0</version>
             <executions>
               <execution>
                 <id>rococoa</id>
@@ -178,7 +178,7 @@
       <dependency>
         <groupId>com.google.cloud</groupId>
         <artifactId>libraries-bom</artifactId>
-        <version>26.93.0</version>
+        <version>26.97.0</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
@@ -209,7 +209,7 @@
     <dependency>
       <groupId>com.github.umjammer.rococoa</groupId> <!-- org.rococoa / com.github.umjammer.rococoa -->
       <artifactId>rococoa-core</artifactId>
-      <version>0.8.16</version>
+      <version>0.8.18</version>
     </dependency>
 
     <dependency>
@@ -231,33 +231,13 @@
     <dependency>
       <groupId>com.google.genai</groupId>
       <artifactId>google-genai</artifactId>
-      <version>2.3.0</version>
-      <exclusions>
-        <exclusion>
-          <groupId>com.fasterxml.jackson.core</groupId>
-          <artifactId>jackson-core</artifactId>
-        </exclusion>
-        <exclusion>
-          <groupId>com.fasterxml.jackson.core</groupId>
-          <artifactId>jackson-databind</artifactId>
-        </exclusion>
-      </exclusions>
+      <version>2.12.0</version>
     </dependency>
-<dependency>
-  <groupId>com.fasterxml.jackson.core</groupId>
-  <artifactId>jackson-databind</artifactId>
-  <version>2.23.0</version>
-</dependency>
-<dependency>
-  <groupId>com.fasterxml.jackson.core</groupId>
-  <artifactId>jackson-core</artifactId>
-  <version>2.23.0</version>
-</dependency>
 
     <dependency>
       <groupId>com.github.umjammer</groupId> <!-- vavi / com.github.umjammer -->
       <artifactId>vavi-commons</artifactId>
-      <version>1.1.25</version>
+      <version>1.1.26</version>
     </dependency>
 
     <dependency>
@@ -298,12 +278,12 @@
 <dependency>
   <groupId>org.json</groupId>
   <artifactId>json</artifactId>
-  <version>20260814</version>
+  <version>20261213</version>
 </dependency>
 <dependency>
   <groupId>io.opentelemetry</groupId>
   <artifactId>opentelemetry-api</artifactId>
-  <version>1.68.0</version>
+  <version>1.69.1</version>
 </dependency>
 <dependency>
   <groupId>net.minidev</groupId>
@@ -347,12 +327,12 @@
     <dependency>
       <groupId>com.agentclientprotocol</groupId>
       <artifactId>acp-core</artifactId>
-      <version>0.81.0</version>
+      <version>0.84.0</version>
     </dependency>
     <dependency>
       <groupId>com.agentclientprotocol</groupId>
       <artifactId>acp-json-jackson2</artifactId>
-      <version>0.81.0</version>
+      <version>0.84.0</version>
       <scope>runtime</scope>
     </dependency>
 
